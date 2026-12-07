@@ -38,4 +38,4 @@ Requests and responses use JSON. Authenticated requests send `Authorization: Bea
 
 ## Checks
 
-This repository did not include a test framework or existing tests. The build and type-check scripts are available from the root as `npm run build` and `npm run typecheck`.
+Install dependencies from the repository root with `npm install`. Run the automated suite with `npm test`; it covers lifecycle rules, access control, and the Admin audit experience. Run `npm run typecheck` and `npm run build` for workspace type checks and production builds.
